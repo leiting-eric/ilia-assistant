@@ -1,0 +1,13 @@
+国服英雄与海克斯持有胜率来自 AramHex（czgreat）：
+https://github.com/czgreat/aramhex-data
+CC BY-NC 4.0：https://creativecommons.org/licenses/by-nc/4.0/
+许可全文随附于 AramHex-CC-BY-NC-4.0.txt。
+
+内置数据选自提交 9c813389d2b93d4567add4218ee862a570e427e3。
+常规规则 seq 22，首次必棱彩 seq 21。原始数据以英雄和海克斯 ID
+关联、摘选并压缩。胜率由原始胜场数和局数计算。数据仅供非商业使用。
+本软件与数据作者、腾讯及 Riot Games 无隶属或赞助关系。
+
+tencent-catalog.json 的强化 ID、中文名称及稀有度取自腾讯英雄联盟公开资料，
+提取于 2026-12-01。该文件的来源独立于以上国服统计快照：
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json

@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-03",
+  "patch": "19.1",
+  "comps": [
+    {
+      "name": "花式射手 薇恩",
+      "units": ["薇恩", "扎克", "崔斯特", "约里克", "派克", "德莱文", "布隆", "纳尔", "奥拉夫"],
+      "plan": "快速升级 8 · 标准",
+      "avg": 3.85,
+      "top4": 63.63,
+      "win": 14.78,
+      "pick": 0.19,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=b8184d9a654a8f9d6864aec8623002ab&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "编舞师 阿狸/拉露恩",
+      "units": ["阿狸", "拉露恩", "盖伦", "蕾欧娜", "永恩", "玛尔扎哈", "佛耶戈", "奎桑提"],
+      "plan": "快速升级 8 · 标准",
+      "avg": 3.91,
+      "top4": 62.05,
+      "win": 16.32,
+      "pick": 0.08,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=bc3dff5f583ac7dae503df766d25c763&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "海之歌 塔莉垭/格雷福斯",
+      "units": [
+        "塔莉垭",
+        "格雷福斯",
+        "扎克",
+        "悠米",
+        "辛德拉",
+        "雷克顿",
+        "俄洛伊",
+        "佐伊",
+        "塔里克"
+      ],
+      "plan": "快速升级 9 · 标准",
+      "avg": 4.04,
+      "top4": 59.26,
+      "win": 13.87,
+      "pick": 0.23,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=0658622b76328916e8ec3c233377786d&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "天才 玛尔扎哈",
+      "units": ["玛尔扎哈", "阿木木", "艾克", "拉露恩", "布隆", "拉克丝", "妮蔻"],
+      "plan": "追三星 7 · 标准",
+      "avg": 4.07,
+      "top4": 58.21,
+      "win": 14.03,
+      "pick": 0.23,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=a737b4ad91fd3ecb04e3d5117ac81c98&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "舞者 佛耶戈",
+      "units": ["佛耶戈", "贝蕾亚", "阿木木", "永恩", "盖伦", "亚索", "卡蜜尔", "凯隐"],
+      "plan": "追三星 7 · 标准",
+      "avg": 4.08,
+      "top4": 58.26,
+      "win": 13.37,
+      "pick": 0.15,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=02b5fed2af1e0c12670c6e999b58a9f0&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "高能流行 吉格斯",
+      "units": ["吉格斯", "可酷伯", "萨勒芬妮", "提莫", "璐璐", "崔丝塔娜", "盖伦", "斯维因"],
+      "plan": "追三星 5 · 简单",
+      "avg": 4.17,
+      "top4": 55.49,
+      "win": 19.35,
+      "pick": 0.47,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=8d121934a09360c95373c810f3a0a663&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "古典乐 烬",
+      "units": [
+        "烬",
+        "锤石",
+        "弗拉基米尔",
+        "梅尔",
+        "加里奥",
+        "奎桑提",
+        "内瑟斯",
+        "卢锡安",
+        "史密奇"
+      ],
+      "plan": "快速升级 8 · 标准",
+      "avg": 4.18,
+      "top4": 55.42,
+      "win": 16.99,
+      "pick": 0.48,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=6c1e36df25bbe645af06b1c4532b4e13&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "大触打击乐 德莱文",
+      "units": ["德莱文", "卡莎", "布隆", "斯维因", "薇恩", "悠米", "俄洛伊", "奥拉夫"],
+      "plan": "追三星 7 · 标准",
+      "avg": 4.22,
+      "top4": 54.87,
+      "win": 16.94,
+      "pick": 0.04,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=fdbc854aac123e878f8570a0c2da42bf&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "法师 巴德",
+      "units": ["巴德", "阿木木", "梅尔", "奎桑提", "加里奥", "斯维因", "贾克斯"],
+      "plan": "追三星 7 · 标准",
+      "avg": 4.23,
+      "top4": 55.7,
+      "win": 13.57,
+      "pick": 0.03,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=ac2db870f8153ccee2c1a33328eb8a32&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "爵士乐 凯尔",
+      "units": ["凯尔", "约里克", "梅尔", "史密奇", "加里奥", "巴德", "斯维因", "卡蜜尔", "奥拉夫"],
+      "plan": "快速升级 8 · 标准",
+      "avg": 4.26,
+      "top4": 55.92,
+      "win": 13.44,
+      "pick": 0.02,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=214c486d4fb159bf9ff2e917658fa995&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "舞者 亚索",
+      "units": [
+        "亚索",
+        "奎桑提",
+        "永恩",
+        "奈德丽",
+        "贝蕾亚",
+        "佛耶戈",
+        "内瑟斯",
+        "卡特琳娜",
+        "凯隐"
+      ],
+      "plan": "快速升级 8 · 标准",
+      "avg": 4.3,
+      "top4": 56,
+      "win": 6.44,
+      "pick": 0.03,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=48dfbd800e6a12985ecee74405f66196&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "五杀乐队 凯尔",
+      "units": [
+        "凯尔",
+        "约里克",
+        "莫德凯撒",
+        "洛克",
+        "佛耶戈",
+        "斯维因",
+        "卡尔萨斯",
+        "纳尔",
+        "奥拉夫"
+      ],
+      "plan": "快速升级 8 · 标准",
+      "avg": 4.3,
+      "top4": 54.57,
+      "win": 9.5,
+      "pick": 0.31,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=caa0d016b68741b15d92b77c88430ec7&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "花式射手 德莱文/佛耶戈",
+      "units": ["德莱文", "佛耶戈", "布隆", "约里克", "永恩", "卡莎", "纳尔"],
+      "plan": "追三星 7 · 标准",
+      "avg": 4.33,
+      "top4": 52.2,
+      "win": 15.32,
+      "pick": 0.11,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=85af7195e87ed424d82bd6b42a67f307&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "编舞师 阿狸",
+      "units": ["阿狸", "梅尔", "蕾欧娜", "盖伦", "加里奥", "佛耶戈", "斯维因", "奎桑提", "史密奇"],
+      "plan": "快速升级 8 · 标准",
+      "avg": 4.36,
+      "top4": 52.15,
+      "win": 15.44,
+      "pick": 0.47,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=15aa6c1e6a98a9eefc3d23cfd42bf04b&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "爵士乐 金克丝",
+      "units": ["金克丝", "希瓦娜", "史密奇", "梅尔", "悠米", "加里奥", "布隆", "卢锡安", "安妮"],
+      "plan": "快速升级 8 · 标准",
+      "avg": 4.41,
+      "top4": 52.21,
+      "win": 12.52,
+      "pick": 0.61,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=414a4880cd13089247dd214ccedafd71&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    },
+    {
+      "name": "离子火花 金克丝",
+      "units": [
+        "金克丝",
+        "希瓦娜",
+        "格温",
+        "阿萝拉",
+        "提伯斯",
+        "安妮",
+        "伊莉丝",
+        "厄运小姐",
+        "蕾欧娜"
+      ],
+      "plan": "快速升级 8 · 标准",
+      "avg": 4.41,
+      "top4": 51.14,
+      "win": 11.3,
+      "pick": 0.42,
+      "url": "https://op.gg/zh-cn/tft/meta-trends/comps?deckId=8a9c175a27678ea6cbc85f27e6e229df&region=global&runId=20261203T071857Z&tier=ALL&version=set19-v20&window=72"
+    }
+  ],
+  "builds": {
+    "薇恩": {
+      "id": "Vayne19",
+      "name": "Vayne",
+      "items": ["Guinsoo's Rageblade", "Guinsoo's Rageblade", "Kraken's Fury"]
+    },
+    "阿狸": {
+      "id": "19_Ahri",
+      "name": "Ahri",
+      "items": ["Blue Buff", "Jeweled Gauntlet", "Rabadon's Deathcap"]
+    },
+    "拉露恩": {
+      "id": "Alune19",
+      "name": "Alune",
+      "items": ["Morellonomicon", "Spear of Shojin", "Void Staff"]
+    },
+    "塔莉垭": {
+      "id": "Taliyah19",
+      "name": "Taliyah",
+      "items": ["Jeweled Gauntlet", "Nashor's Tooth", "Rabadon's Deathcap"]
+    },
+    "格雷福斯": {
+      "id": "Graves19",
+      "name": "Graves",
+      "items": ["Bloodthirster", "Sterak's Gage", "Titan's Resolve"]
+    },
+    "玛尔扎哈": {
+      "id": "Malzahar19",
+      "name": "Malzahar",
+      "items": ["Jeweled Gauntlet", "Rabadon's Deathcap", "Striker's Flail"]
+    },
+    "佛耶戈": {
+      "id": "Viego19",
+      "name": "Viego",
+      "items": ["Edge of Night", "Hand Of Justice", "Infinity Edge"]
+    },
+    "吉格斯": {
+      "id": "Ziggs19",
+      "name": "Ziggs",
+      "items": ["Guinsoo's Rageblade", "Jeweled Gauntlet", "Striker's Flail"],
+      "guide": true
+    },
+    "烬": {
+      "id": "Jhin19",
+      "name": "Jhin",
+      "items": ["Infinity Edge", "Last Whisper", "Striker's Flail"]
+    },
+    "德莱文": {
+      "id": "Draven19",
+      "name": "Draven",
+      "items": ["Deathblade", "Last Whisper", "Spear of Shojin"]
+    },
+    "巴德": {
+      "id": "Bard19",
+      "name": "Bard",
+      "items": ["Guinsoo's Rageblade", "Jeweled Gauntlet", "Striker's Flail"]
+    },
+    "凯尔": {
+      "id": "Kayle19",
+      "name": "Kayle",
+      "items": ["Guinsoo's Rageblade", "Jeweled Gauntlet", "Striker's Flail"]
+    },
+    "亚索": {
+      "id": "Yasuo19",
+      "name": "Yasuo",
+      "items": ["Hand Of Justice", "Quicksilver", "Radiant Sterak's Gage"]
+    },
+    "金克丝": {
+      "id": "Jinx19",
+      "name": "Jinx",
+      "items": ["Guinsoo's Rageblade", "Infinity Edge", "Striker's Flail"]
+    }
+  }
+}
